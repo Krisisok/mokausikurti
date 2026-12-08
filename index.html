@@ -275,33 +275,27 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 .gchip{font-size:12.5px;font-weight:600;background:rgba(17,17,17,.1);border-radius:999px;padding:6px 13px}
 
 /* prizes */
-.przg__t{font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(17,17,17,.5);margin:var(--s4) 0 14px}
-.przg__t:first-of-type{margin-top:0}
 .przs{display:grid;gap:12px}
-@media(min-width:700px){.przs--3{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1040px){.przs--3{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:760px){.przs--2{grid-template-columns:repeat(2,1fr)}}
-.prz{border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line);padding:24px}
-.prz__ico{width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:rgba(17,17,17,.76)}
-.prz__ico svg{width:23px;height:23px;display:block}
-.prz__ico--logo{width:auto;max-width:132px;padding:0 13px}
-.prz__ico--logo svg{width:auto;height:15px}
-.prz h4{font-size:1.05rem;font-weight:600;letter-spacing:-.015em;margin-top:14px}
-.prz p{font-size:14.8px;color:var(--ink-2);margin-top:7px;line-height:1.56}
-.prz--lg h4{font-size:1.15rem}
-.prz--wide h4{font-size:1.15rem}
-.prz--wide p{max-width:78ch}
-.przmore{margin-top:var(--s4);border-radius:var(--r-lg);background:var(--peach-tint);padding:30px 32px}
-.przmore h3{font-size:1.3rem;font-weight:600;letter-spacing:-.016em;color:var(--peach-ink)}
-.przmore p{font-size:15px;color:rgba(17,17,17,.72);line-height:1.56;margin-top:10px;max-width:72ch}
-.przfin{margin-top:14px;border-radius:var(--r-lg);background:var(--periwinkle);padding:30px 32px;display:flex;flex-wrap:wrap;gap:var(--s3) var(--s4);align-items:center;justify-content:space-between}
+@media(min-width:700px){.przs{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.przs{grid-template-columns:repeat(3,1fr)}}
+.prz{border-radius:var(--r-md);background:var(--surface);border:1px solid var(--line);padding:20px 22px;display:flex;flex-direction:column;gap:7px}
+.prz__tag{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);margin-bottom:1px}
+.prz__ico{flex:0 0 auto;width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:rgba(17,17,17,.76)}
+.prz__ico svg{width:17px;height:17px;display:block}
+.prz__ico--logo{width:auto;padding:0 10px}
+.prz__ico--logo svg{width:auto;height:12px}
+.prz h4{font-size:1.1rem;font-weight:600;letter-spacing:-.018em}
+.prz p{font-size:14.5px;color:var(--ink-2);line-height:1.52}
+.przmore{margin-top:14px;border-radius:var(--r-lg);background:var(--peach-tint);padding:26px 28px}
+.przmore h3{font-size:1.22rem;font-weight:600;letter-spacing:-.016em;color:var(--peach-ink)}
+.przmore p{font-size:14.8px;color:rgba(17,17,17,.72);line-height:1.56;margin-top:8px;max-width:76ch}
+.przfin{margin-top:12px;border-radius:var(--r-lg);background:var(--periwinkle);padding:26px 28px;display:flex;flex-wrap:wrap;gap:var(--s3) var(--s4);align-items:center;justify-content:space-between}
 .przfin__txt{flex:1 1 440px;min-width:0}
-.przfin h3{font-size:1.3rem;font-weight:600;letter-spacing:-.016em}
-.przfin p{font-size:15px;color:rgba(17,17,17,.72);line-height:1.56;margin-top:10px}
+.przfin h3{font-size:1.22rem;font-weight:600;letter-spacing:-.016em}
+.przfin p{font-size:14.8px;color:rgba(17,17,17,.72);line-height:1.56;margin-top:8px}
 @media(max-width:560px){
-  .przmore,.przfin{padding:24px 22px}
-  .przmore h3,.przfin h3{font-size:1.18rem}
-  .prz{padding:20px}
+  .przmore,.przfin{padding:22px 20px}
+  .przmore h3,.przfin h3{font-size:1.14rem}
 }
 
 /* value */
@@ -766,22 +760,13 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
       <p class="lede">Kartu su konkurso partneriais ruošiame išskirtinius prizus mokiniams, mokytojams ir mokykloms — nuo technologinių prizų, edukacijų ir pramogų iki nepamirštamų kelionių. Norime, kad kiekvienas, prisidedantis prie #MokausiKurti iniciatyvos, turėtų galimybę būti pastebėtas ir įvertintas.</p>
     </div>
 
-    <h3 class="przg__t">Prizai mokiniams</h3>
-    <div class="przs przs--3">
-      <article class="prz"><div class="prz__ico" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7.4" y="2.5" width="9.2" height="19" rx="2.3"/><path d="M10.5 5.2h3"/><path d="M9.6 18.9h4.8"/></svg></div><h4>„iPhone 18 Pro“</h4><p>Technologinis konkurso prizas geriausio projekto kūrėjui.</p></article>
-      <article class="prz"><div class="prz__ico" style="background:var(--lilac)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="5.6" width="18.8" height="12.8" rx="2"/><path d="M2.6 9.1h18.8M2.6 14.9h18.8"/><path d="M7 5.6v3.5M7 14.9v3.5M12 5.6v3.5M12 14.9v3.5M17 5.6v3.5M17 14.9v3.5"/><path d="M10.7 10.3l3.3 1.7-3.3 1.7z"/></svg></div><h4>Kino seansas</h4><p>Galimybė kartu su komanda pasimėgauti kino seansu, smagiai praleisti laiką ir pasidžiaugti pasiektais rezultatais.</p></article>
-      <article class="prz"><div class="prz__ico" style="background:var(--olive-sand)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="10.2" cy="6.6" rx="6.6" ry="2.6"/><path d="M3.6 6.6v4.3c0 1.44 2.96 2.6 6.6 2.6s6.6-1.16 6.6-2.6V6.6"/><path d="M3.6 10.9v4.3c0 1.44 2.96 2.6 6.6 2.6s6.6-1.16 6.6-2.6v-4.3"/></svg></div><h4>Finansinio raštingumo edukacija</h4><p>Edukacija su banko ekspertu, kurios metu mokiniai įgis praktinių žinių apie finansus, taupymą ir atsakingą pinigų valdymą.</p></article>
-    </div>
-
-    <h3 class="przg__t">Prizai mokytojams</h3>
-    <div class="przs przs--2">
-      <article class="prz prz--lg"><div class="prz__ico" style="background:var(--teal-mist)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.3"/><ellipse cx="12" cy="12" rx="9.4" ry="4"/><ellipse cx="12" cy="12" rx="9.4" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.4" ry="4" transform="rotate(-60 12 12)"/></svg></div><h4>Kelionė į CERN</h4><p>Išskirtinė galimybė apsilankyti Europos branduolinių mokslinių tyrimų organizacijoje netoli Ženevos, iš arti susipažinti su pažangiais moksliniais tyrimais, technologijomis ir pasisemti naujų idėjų savo pamokoms.</p></article>
-      <article class="prz prz--lg"><div class="prz__ico" style="background:var(--lavender)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.7 2.7 2.7 14.5 0 17.2M12 3.4c-2.7 2.7-2.7 14.5 0 17.2"/></svg></div><h4>Kelionė į Londoną — „Bett“ parodą</h4><p>Kelionė kartu su „EditAI“ komanda į tarptautinę švietimo technologijų parodą „Bett“. Galimybė susipažinti su naujausiomis švietimo inovacijomis, atrasti įdomių ugdymo sprendimų ir pasisemti įkvėpimo iš viso pasaulio švietimo profesionalų.</p></article>
-    </div>
-
-    <h3 class="przg__t">Prizai mokykloms</h3>
     <div class="przs">
-      <article class="prz prz--wide"><div class="prz__ico prz__ico--logo" style="background:var(--peach-tint)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 32" fill="currentColor" role="img" aria-label="EditAI">
+      <article class="prz"><span class="prz__tag"><span class="prz__ico" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7.4" y="2.5" width="9.2" height="19" rx="2.3"/><path d="M10.5 5.2h3"/><path d="M9.6 18.9h4.8"/></svg></span>Mokiniams</span><h4>„iPhone 18 Pro“</h4><p>Technologinis konkurso prizas geriausio projekto kūrėjui.</p></article>
+      <article class="prz"><span class="prz__tag"><span class="prz__ico" style="background:var(--lilac)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="5.6" width="18.8" height="12.8" rx="2"/><path d="M2.6 9.1h18.8M2.6 14.9h18.8"/><path d="M7 5.6v3.5M7 14.9v3.5M12 5.6v3.5M12 14.9v3.5M17 5.6v3.5M17 14.9v3.5"/><path d="M10.7 10.3l3.3 1.7-3.3 1.7z"/></svg></span>Mokiniams</span><h4>Kino seansas</h4><p>Galimybė kartu su komanda pasimėgauti kino seansu, smagiai praleisti laiką ir pasidžiaugti pasiektais rezultatais.</p></article>
+      <article class="prz"><span class="prz__tag"><span class="prz__ico" style="background:var(--olive-sand)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="10.2" cy="6.6" rx="6.6" ry="2.6"/><path d="M3.6 6.6v4.3c0 1.44 2.96 2.6 6.6 2.6s6.6-1.16 6.6-2.6V6.6"/><path d="M3.6 10.9v4.3c0 1.44 2.96 2.6 6.6 2.6s6.6-1.16 6.6-2.6v-4.3"/></svg></span>Mokiniams</span><h4>Finansinio raštingumo edukacija</h4><p>Edukacija su banko ekspertu, kurios metu mokiniai įgis praktinių žinių apie finansus, taupymą ir atsakingą pinigų valdymą.</p></article>
+      <article class="prz"><span class="prz__tag"><span class="prz__ico" style="background:var(--teal-mist)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.3"/><ellipse cx="12" cy="12" rx="9.4" ry="4"/><ellipse cx="12" cy="12" rx="9.4" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.4" ry="4" transform="rotate(-60 12 12)"/></svg></span>Mokytojams</span><h4>Kelionė į CERN</h4><p>Išskirtinė galimybė apsilankyti Europos branduolinių mokslinių tyrimų organizacijoje netoli Ženevos, iš arti susipažinti su pažangiais moksliniais tyrimais ir pasisemti naujų idėjų savo pamokoms.</p></article>
+      <article class="prz"><span class="prz__tag"><span class="prz__ico" style="background:var(--lavender)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.7 2.7 2.7 14.5 0 17.2M12 3.4c-2.7 2.7-2.7 14.5 0 17.2"/></svg></span>Mokytojams</span><h4>Kelionė į Londoną — „Bett“ parodą</h4><p>Kelionė kartu su „EditAI“ komanda į tarptautinę švietimo technologijų parodą „Bett“ — naujausios švietimo inovacijos ir įkvėpimas iš viso pasaulio švietimo profesionalų.</p></article>
+      <article class="prz"><span class="prz__tag"><span class="prz__ico prz__ico--logo" style="background:var(--peach-tint)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 32" fill="currentColor" role="img" aria-label="EditAI">
         <path d="M43.2888 12.8638C41.4359 10.6951 38.5514 9.30551 35.3301 9.30551C29.7295 9.30551 25.1816 13.5165 25.1816 18.6749C25.1816 23.8544 29.7295 28.0443 35.3301 28.0443C38.5514 28.0443 41.4149 26.6547 43.2888 24.486V27.3495H46.068V4.10498H43.2888V12.8638ZM35.3511 25.2861C31.2875 25.2861 27.9609 22.3174 27.9609 18.6749C27.9609 15.0324 31.2665 12.0637 35.3511 12.0637C39.4147 12.0637 42.7413 15.0324 42.7413 18.6749C42.7203 22.3384 39.4147 25.2861 35.3511 25.2861Z"/>
         <path d="M53.416 8.33691H50.6367V27.3705H53.416V8.33691Z"/>
         <path d="M96.0517 4.10498H93.2725V27.3705H96.0517V4.10498Z"/>
@@ -790,7 +775,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
         <path d="M66.8484 11.1373V8.35805H62.8269V4.10498H60.0477V8.35805H56.7842V11.1373H60.0477V27.3916H62.8269V11.1373H66.8484Z"/>
         <path d="M78.8285 4.12622C77.3336 4.12622 76.0282 4.96842 75.4808 6.27381L66.5957 27.3707H69.6065L72.8911 19.5804H84.4081L87.44 27.3707H90.4087L82.2184 6.35803C81.692 5.03158 80.3445 4.12622 78.8285 4.12622ZM74.0491 16.8223L78.0495 7.34761C78.1548 7.0739 78.4917 6.90546 78.8496 6.90546C79.2075 6.90546 79.5444 7.09495 79.6497 7.36866L83.3343 16.8223H74.0491Z"/>
         <path d="M101.778 4V4.67375H100.473V8.06357H99.6728V4.67375H98.3674V4H101.778ZM106.179 8.08463L106.031 5.68438C106.01 5.36856 106.01 4.98957 106.01 4.54742H105.968C105.863 4.90535 105.737 5.38962 105.631 5.7686L104.894 8.02146H104.052L103.315 5.70543C103.231 5.38961 103.126 4.90535 103.042 4.54742H102.999C102.999 4.92641 102.978 5.3054 102.978 5.68438L102.831 8.08463H102.052L102.347 4.02105H103.568L104.263 6.00021C104.347 6.31603 104.431 6.61079 104.536 7.03189H104.558C104.663 6.6529 104.747 6.31602 104.831 6.02126L105.526 4.02105H106.684L107 8.08463H106.179Z"/>
-      </svg></div><h4>Metinės „EditAI“ platformos licencijos</h4><p>Galimybė mokykloms naudotis integruoto ugdymo platforma „EditAI“, kurti tarpdalykinius projektus, skatinti mokytojų bendradarbiavimą ir praturtinti ugdymo procesą inovatyviais sprendimais.</p></article>
+      </svg></span>Mokykloms</span><h4>Metinės „EditAI“ platformos licencijos</h4><p>Galimybė mokykloms naudotis integruoto ugdymo platforma „EditAI“, kurti tarpdalykinius projektus ir skatinti mokytojų bendradarbiavimą.</p></article>
     </div>
 
     <div class="przmore">
