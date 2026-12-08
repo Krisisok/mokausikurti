@@ -30,27 +30,16 @@ img{max-width:100%}
 </style>
 </head>
 <body>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap">
+<link rel="preload" href="font/prompt-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/prompt-500.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Prompt „ū/Ū" makronas pataisytas: plonesnis, žemiau, optiškai centruotas.
-   Perrašo tik šiuos du simbolius, visa kita lieka originalus Prompt. */
-@font-face{font-family:"Prompt";font-style:normal;font-weight:300;font-display:swap;
-src:url(data:font/woff2;base64,d09GMgABAAAAAAHEAA4AAAAAA2wAAAF0AAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAANBEICoFEgS0BNgIkAwwLCAAEIAUGByAbWgLIjtRRLbyMePj/tf/tc2cQNW/v07SSWERC5CeLmCfRJv7yP77Wcse/PbwGfEAhJxRYmhUGEkFZRoFkURq2toTTG7ZCuSiHU8h3uiRQGxBCEkKgptbaislTZy9WXQ5FwIbe+sryxrs3HN6r7XPUkra3OcjSlOitCqmQlmNW/ou1BsYEyAHdzKTJs9obHztjV/parKo8nxi32kdcgdQ8VaK9DAmgsUyoXHvKe0HsKiJ2ivb/hoBxFKkHMlBVjgzGFEAOkiTled4wb7iuTl57U5Xa+ak6ar98FFmtdP5hrZLH5h/UXNfwC0s0ydUMrA2ouFZ5bXf341OOq92oTp8ufWp/v1xypnRu2boda9ZFKJtbeqbEgtsjh7d13rptWf85g89eGrawXzZ3zptZ08cvPQIEwsSbLfbdXVdv9LfqWfYe7i0dWIC3HxcNN7B42pfVQTUJBPnE/ytJd1gMbAiesvhlIDAhzTMBmaZSLQCqypiKGQg=) format("woff2");
-unicode-range:U+016A-016B;}
-@font-face{font-family:"Prompt";font-style:normal;font-weight:400;font-display:swap;
-src:url(data:font/woff2;base64,d09GMgABAAAAAAHIAA4AAAAAA2wAAAF3AAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAANBEICoFEgS0BNgIkAwwLCAAEIAUGByAbWgLIjtRRLbyMePja7/Xc3ZcCEbuyJXaREbI8HhWCAnSk8vM/vtZsBzIY+PBNJj6R6cA2kgjKQgkkkM67S8BzGwPR1fG1LXqzSwK1ACEkIQRqaKWNmDRl1iLVFFACbOilj9w22rX+0B5tnqP2tLntQU6z4oIy0qm0DDN7GWsMiPFQxrrwz4mTZrYzLnbEzvS7VMX9YkJUtIu4DKlZeoh2MhIyGskCjRTaoVAIYmcJsaOk8roAIUrUBRlUQRUMwmRAAZIkFUXRoGiwtnZRa2NZreJwbbXev4hcM514XvP0y6pnNdYGeueMpcwacQ8nez0of1i+edDaPmvVyk2H9R1W++/FSydvbLmzfOOKpUs2rlh+Z8uNExcvn1MxaXi7aqcNW5f229zr4MHNw1ZM2vxpw6QWq7oOAQJhwuh5j62tO+pPtZy/wpMloxbB5+8Lh+ldOh3NTVFVAkExoXIF6bZY74ngyvE/OTAqLTMKWRNpGCBVZFYpAwAA) format("woff2");
-unicode-range:U+016A-016B;}
-@font-face{font-family:"Prompt";font-style:normal;font-weight:500;font-display:swap;
-src:url(data:font/woff2;base64,d09GMgABAAAAAAHQAA4AAAAAA3AAAAF/AAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAANBEICoFIgS8BNgIkAwwLCAAEIAUGByAbXALIHoPj7qANhUULWjBFey6vCL72Y/vuDjGJatUsdKZLSgwZYvBsVimR/39j7t92aWqGiSTVRhTtYqHxOqwkomrV/tvyuLsg8WdMKLECDCSCZjOb73wiu5uIz20MQfEGjXZFb3ZJoBkQQhJCoNGwUbGzV1oL9QpUgQ0z5uTafd41MQ6jz1E7GL2RfU618a2GdJEacVw/ESeWIgm1ABQA2M6UKGADDcdIeq1qPeJUHI8jtAVI/YQ8xmUkZHTLAt2KcRRFEGdV4rT6fw2BEFVtIINa1GIVewAUkCSpYMzC7A4qpvTUUPB8CzT/viEimbDySt58V7yQOhr+MZLdSejah/rb0/xpRzInyEFzFqWDaerb1eHGxfJVTWt9RXmuaq6WLzZ2DrfhuGB4nC7tGGywL6mHus0lhv3Q0t1cUtCm8wCBsHVU3nLTQY/81GfiPTzVV00D/h5rAjBRfaTLLALqJBCUrf9m0o3ExAQSmePfBLCeuq0j65NGAVAr0ypcAAA=) format("woff2");
-unicode-range:U+016A-016B;}
-@font-face{font-family:"Prompt";font-style:normal;font-weight:600;font-display:swap;
-src:url(data:font/woff2;base64,d09GMgABAAAAAAHwAA4AAAAAA3AAAAGdAAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAANBEICoFIgS8BNgIkAwwLCAAEIAUGByAbXALIPgzwZDRe70AsXirUBMeYaiaji95sQ/wfsipCGw9f+/E7d3e/OaLazCXRPEODSLTkIYtFs8qQxCrPbPdbwokMrLuwkqkMbJu1yyKa3IH9PGwecsAWUf1PUhs1c77KWicLVFkSWKm3AVBsvNRCyLbc8W0PzbPwTRJP6C3AL0kskMDCzKIEouZtgaQ3LJF8c/Ei+S6XBJoBISQhBBr1M0AsWLRig3oFKsDE40yQ624n9p4+ZcBz1J4BO5jltCltUUO6FJbly9hlSsyFOvCLz+bP5YMwh47F8fS9As/Mi1uDIq4CqVd6gUEyEjK6yQLdFINQFEEcrxDHKu8gEKIiIINaw3QsApRM8liw0Vm6dreU5v01zeVMi+Yvbyk3pYtvmi6/y/S6cXdBn4UxURvjtp4c9LwfuMfzeE0Ph535q1p/XMsq3tLVS5esW73iepTlTfw1j/fue2zrWK9dm0eMoTrZ7wp/tQCBME//bW0z/tXyN3jZ74CvKwyuZs+hTgJBmfcf6akYQwYINMffUognHTaxZD2PTbhaWag6BAAAAA==) format("woff2");
-unicode-range:U+016A-016B;}
-@font-face{font-family:"Prompt";font-style:normal;font-weight:700;font-display:swap;
-src:url(data:font/woff2;base64,d09GMgABAAAAAAHQAA4AAAAAA3AAAAF/AAEAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAANBEICoFIgS4BNgIkAwwLCAAEIAUGByAbWwLIjtRG81hk4uH7tddz324BiF1I1bHur2PFZDMdH3AlVkg2v2r/1x1/uxz4eJOLX+SCP8WBBBJYSFmSSPNcAtCgTlZsgnLtMz/TkksCTQEhJCEEGuuqu5g7f+laDeVQDDgZarisbVu2a2+F7s9RR7rvwD5Lm9ID9UhH0kYs0TK2Gx2zoCF07p9z5i7pqWeURGn6UayvKp8dV3pGHIPUMdWgpwwJGdrKBNrK9UQuF0RpMVFSXHdKgBDFWoAM1Ed9jMM8QA6SJOV53jpvs6NZ3nRPvcb5vmaavnkaWZN0+EmTwrPKx413NPjag2qHROO4lSc7V1fWVK7e3PZrW02ODd+0bFPzn2evFU7ePz1/8YLZsxctmH/6/smjZ66ecW/tMO/Xfnf55gH32qxZ0vtQd73K+xtj32/oNRIIhNk/LxV+7Ggx9X/DLPsED9efuggfvqyZpEvxd7qYDRcaSCDIZ9dtJtXqomu6KFCz+K2LkYGpzMCS6XDswvVlrCKjAQA=) format("woff2");
-unicode-range:U+016A-016B;}
+/* Prompt — EditAI firminis šriftas, pateikiamas kartu su puslapiu (SIL Open Font License 1.1).
+   Pilnas lietuviškas rinkinys, todėl atskiro „ū" pataisymo nebereikia. */
+@font-face{font-family:"Prompt";font-style:normal;font-weight:300;font-display:swap;src:url(font/prompt-300.woff2) format("woff2")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:400;font-display:swap;src:url(font/prompt-400.woff2) format("woff2")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:500;font-display:swap;src:url(font/prompt-500.woff2) format("woff2")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:600;font-display:swap;src:url(font/prompt-600.woff2) format("woff2")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:700;font-display:swap;src:url(font/prompt-700.woff2) format("woff2")}
 
 :root{
   /* EditAI Brand Guidelines v1.0 — primary palette */
@@ -90,7 +79,8 @@ section[id]{scroll-margin-top:88px}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.62;font-weight:400;-webkit-font-smoothing:antialiased}
 img,svg,video{max-width:100%}
 a{color:inherit}
-h1,h2,h3,h4{margin:0;text-wrap:balance;line-height:1.14;letter-spacing:-.015em;font-weight:700}
+b,strong{font-weight:600}
+h1,h2,h3,h4{margin:0;text-wrap:balance;line-height:1.14;letter-spacing:-.012em;font-weight:500}
 p{margin:0}
 .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
 .sec{padding-block:var(--s6)}
@@ -149,11 +139,11 @@ a:focus-visible,button:focus-visible{outline:2.5px solid var(--peach-deep);outli
 .hf__l{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(17,17,17,.5)}
 .hf__v{font-size:16px;font-weight:500;color:#111111;margin-top:8px;line-height:1.46}
 .hero__kicker{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(17,17,17,.62);margin-bottom:var(--s3)}
-.hero h1{font-size:clamp(2.5rem,6.6vw,4.3rem);letter-spacing:-.03em;color:#111111}
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.3rem);letter-spacing:-.024em;color:#111111}
 .hero h1 .hash{color:#FDFCF8}
 .hero__sub{display:block;font-size:clamp(1.1rem,2.4vw,1.6rem);font-weight:500;letter-spacing:-.01em;line-height:1.26;margin-top:.55em}
 .hero__lede{margin-top:var(--s3);font-size:clamp(16.5px,1.8vw,18.5px);color:rgba(17,17,17,.74);max-width:60ch;line-height:1.6}
-.hero__lede b{font-weight:700;color:#111111}
+.hero__lede b{font-weight:600;color:#111111}
 
 .fact + 
 /* logo tiles */
@@ -182,7 +172,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 
 /* section head */
 .shead{max-width:none;margin-bottom:var(--s4)}
-.shead h2{font-size:clamp(1.95rem,4.4vw,3rem);letter-spacing:-.028em}
+.shead h2{font-size:clamp(1.95rem,4.4vw,3rem);letter-spacing:-.022em}
 .shead .lede{margin-top:var(--s2);max-width:none}
 
 /* diagrams */
@@ -192,7 +182,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 @media(min-width:960px){.diaghint{display:none}}
 .d-leg{fill:var(--ink-2);font-size:13px;font-weight:500}
 .d-badge{fill:#111111;font-size:13px;font-weight:600}
-.d-num{fill:#111111;font-size:17px;font-weight:700}
+.d-num{fill:#111111;font-size:17px;font-weight:600}
 .d-ttl{fill:var(--ink);font-size:16.5px;font-weight:600}
 .d-sub{fill:var(--ink-2);font-size:13px;font-weight:400}
 .d-month{fill:var(--ink-2);font-size:12.5px;font-weight:600;letter-spacing:.14em}
@@ -226,7 +216,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 /* how-to video */
 .howto{background:var(--surface-2);border-radius:var(--r-lg);padding:clamp(26px,3.4vw,40px);display:grid;gap:var(--s4);align-items:center}
 @media(min-width:900px){.howto{grid-template-columns:.92fr 1.08fr;gap:var(--s5)}}
-.howto h3{font-size:clamp(1.3rem,2.6vw,1.75rem);font-weight:700;letter-spacing:-.025em;margin-top:12px}
+.howto h3{font-size:clamp(1.3rem,2.6vw,1.75rem);font-weight:500;letter-spacing:-.02em;margin-top:12px}
 .howto__p{font-size:15.5px;color:var(--ink-2);line-height:1.58;margin-top:12px}
 .howto__play{display:block;position:relative;border-radius:var(--r-md);overflow:hidden;background:#111111;aspect-ratio:16/9;text-decoration:none;box-shadow:var(--shadow)}
 .howto__play img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease,opacity .2s ease}
@@ -279,7 +269,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 .nom h3{font-size:1.1rem;font-weight:600;letter-spacing:-.018em}
 .nom p{font-size:14.5px;color:var(--ink-2);line-height:1.52}
 .grand{margin-top:14px;border-radius:var(--r-lg);background:var(--sand);color:#111111;padding:30px;display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center}
-.grand h3{font-size:1.3rem;font-weight:700;letter-spacing:-.02em;flex:0 0 auto}
+.grand h3{font-size:1.3rem;font-weight:600;letter-spacing:-.016em;flex:0 0 auto}
 .grand p{font-size:15px;color:rgba(17,17,17,.68);flex:1 1 320px;line-height:1.52}
 .gchips{display:flex;gap:8px;flex-wrap:wrap}
 .gchip{font-size:12.5px;font-weight:600;background:rgba(17,17,17,.1);border-radius:999px;padding:6px 13px}
@@ -312,11 +302,11 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
   .prz--wide p{font-size:15px;line-height:1.56;max-width:52ch}
 }
 .przmore{margin-top:var(--s4);border-radius:var(--r-lg);background:var(--peach-tint);padding:30px 32px}
-.przmore h3{font-size:1.3rem;font-weight:700;letter-spacing:-.02em;color:var(--peach-ink)}
+.przmore h3{font-size:1.3rem;font-weight:600;letter-spacing:-.016em;color:var(--peach-ink)}
 .przmore p{font-size:15px;color:rgba(17,17,17,.72);line-height:1.56;margin-top:10px;max-width:72ch}
 .przfin{margin-top:14px;border-radius:var(--r-lg);background:var(--periwinkle);padding:30px 32px;display:flex;flex-wrap:wrap;gap:var(--s3) var(--s4);align-items:center;justify-content:space-between}
 .przfin__txt{flex:1 1 440px;min-width:0}
-.przfin h3{font-size:1.3rem;font-weight:700;letter-spacing:-.02em}
+.przfin h3{font-size:1.3rem;font-weight:600;letter-spacing:-.016em}
 .przfin p{font-size:15px;color:rgba(17,17,17,.72);line-height:1.56;margin-top:10px}
 @media(max-width:560px){
   .przmore,.przfin{padding:24px 22px}
@@ -358,7 +348,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 .steps8{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid}
 @media(min-width:900px){.steps8{grid-auto-flow:column;grid-template-rows:repeat(4,auto);grid-template-columns:1fr 1fr;column-gap:var(--s5)}}
 .steps8 li{display:flex;gap:16px;padding:16px 0;border-top:1px solid rgba(17,17,17,.18);font-size:15px;color:rgba(17,17,17,.74);line-height:1.58}
-.steps8 .n{flex:0 0 auto;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#A8542A;padding-top:3px;font-variant-numeric:tabular-nums}
+.steps8 .n{flex:0 0 auto;font-size:12.5px;font-weight:600;letter-spacing:.08em;color:#A8542A;padding-top:3px;font-variant-numeric:tabular-nums}
 .steps8 b{color:#111111;font-weight:600}
 .join__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4);align-items:center}
 .doclink{display:flex;align-items:center;gap:18px;margin-top:16px;padding:16px 22px;border:1px solid rgba(17,17,17,.22);border-radius:var(--r-md);background:rgba(253,252,248,.4);text-decoration:none;color:#111111;transition:background .15s ease,border-color .15s ease}
@@ -377,7 +367,7 @@ a.plogo:hover{transform:none;box-shadow:none;opacity:.6}
 .about{display:grid;gap:var(--s5)}
 @media(min-width:960px){.about{grid-template-columns:.95fr 1.05fr;align-items:center}}
 .anums{display:flex;flex-wrap:wrap;gap:var(--s4);margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--line)}
-.anum__n{font-size:1.95rem;font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.anum__n{font-size:1.95rem;font-weight:600;letter-spacing:-.024em;line-height:1;font-variant-numeric:tabular-nums}
 .anum__l{font-size:13px;color:var(--ink-2);margin-top:6px}
 .awards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
 @media(min-width:520px){.awards{grid-template-columns:repeat(4,1fr)}}
